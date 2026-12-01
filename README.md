@@ -138,23 +138,36 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 
 ### 4.2 Đối chiếu với giả thuyết
 
-- **Tình huống, hành vi hay workaround nào lặp lại ở cả 2 người?** Chưa đối chiếu: cần kiểm tra transcript P2.
-- **Giả thuyết nào có bằng chứng ủng hộ? Cái nào bị bác bỏ hoặc không ai nhắc tới?** (A, B, (a), (c), "chưa chắc có đi")
-  Với P1, có khoảng chờ và xem giá nhiều lần, nhưng chưa rõ lý do xem lại có phải để chờ giá giảm (A). P1 gửi lựa chọn cho nhóm thống nhất, nhưng chưa rõ việc chờ nhóm có làm chậm hay gây thiệt hại (B). Việc tìm và so sánh nhiều lựa chọn chưa đủ chứng minh nhiều nguồn là khó khăn (a). P1 chưa nhắc tới lo bị lừa (c) hay chưa chắc có đi; chưa thể kết luận về P2.
-- **Điều gì bất ngờ, nằm ngoài giả thuyết ban đầu?** P1 kể chuyến xe bị nhồi nhét [03:34]; đây là vấn đề chất lượng chuyến đi, chưa có bằng chứng liên hệ với việc đặt vé muộn.
-- **Điều gì vẫn chỉ là giả định, cần hỏi thêm hoặc thử ở ngày 19?** Chưa rõ tại sao P1 xem giá nhiều lần, việc chờ nhóm kéo dài bao lâu, giá đã trả hoặc thay đổi ra sao; cần kiểm tra thêm transcript P2 trước khi kết luận hoặc thử giả thuyết.
+> Trích dẫn P2 lấy nguyên văn từ transcript tự động (faster-whisper), nên còn lỗi nhận dạng. Phần trong ngoặc vuông `[= …]` là cách nhóm hiểu câu đó, không phải lời P2.
+
+- **Tình huống, hành vi hay workaround nào lặp lại ở cả 2 người?**
+  - **Gửi lựa chọn cho người đi cùng rồi mới chốt.** P1: "Mình tìm vé sau đó sẽ gửi cho các bạn để thống nhất" [02:15]. P2: "Mình gửi thông kim trên đó thì bạn ấy để bạn ấy xong trước" [03:27] `[= gửi thông tin chuyến cho bạn xem trước]`.
+  - **Khoảng chờ ngắn (2–3 ngày) và xem lại vài lần.** P1: "chắc rơi khoảng độ tầm 3 ngày" [00:41], "tầm 3 đến 4 lần" [01:57]. P2: "khoảng 2 ngày" [01:48], "Chắc là 2-3 lần" [02:48].
+  - Cả hai đều đặt **xe khách**, chọn giữa **2–3 nhà xe hoặc chuyến**, người đặt trả tiền rồi chia với người đi cùng.
+- **Giả thuyết nào có bằng chứng ủng hộ? Cái nào bị bác bỏ hoặc không ai nhắc tới?**
+  - **B (chờ người đi cùng): ủng hộ ở cả 2 người.** P2 thấy chuyến ổn nhưng chưa đặt vì "chưa biết bạn đừng có đi cùng đợt không" [03:20] `[= chưa biết bạn có đi cùng được không]`. Chưa ai kể việc chờ gây **thiệt hại** (mất chỗ, giá tăng).
+  - **A (bất định về giá): bị làm yếu.** P1 so với mức giá nhóm "đã ta ghé lúc đầu" [03:13] `[= đã thống nhất từ đầu]`. P2 nói giá "cũng xào xào với nhau" [04:30] `[= sàn sàn như nhau]`. Không ai chờ giá giảm.
+  - **(a) quá nhiều thông tin: chưa rõ.** Cả hai đều so sánh vài lựa chọn, nhưng không ai kể là khó hay mất nhiều thời gian.
+  - **(c) sợ bị lừa** và **"chưa chắc có đi": không ai nhắc tới.**
+- **Điều gì bất ngờ, nằm ngoài giả thuyết ban đầu?** Tiêu chí chọn chuyến không phải giá mà là **giờ chạy, điểm đón và chất lượng nhà xe**. P2: "Một kiện ý mình quan tâm là giờ" [02:13], loại chuyến vì "đi sớm quá" và "đón hơi xa" [02:30]. P1 khó chịu vì "Nhà xe nhận quá nhiều khách … nhồi nhét" [03:34], và "Hầu như chuyến xe chuyến xe nào cũng có" [03:52].
+- **Điều gì vẫn chỉ là giả định, cần hỏi thêm hoặc thử ở ngày 19?** Việc chờ người đi cùng có thật sự gây mất chỗ hay tăng giá không. P1 đã nói "có" thay đổi ý định trong lúc chờ [03:03] nhưng chưa được hỏi tiếp. Cả 2 người đều đi xe khách; chưa có dữ liệu về vé máy bay, loại vé mà giá biến động nhiều hơn.
 
 ### 4.3 Insight
 
-*Nhận định sơ bộ từ P1; sẽ cập nhật sau khi kiểm tra và đối chiếu P2.*
+1. **Người đặt vé cho chuyến đi chung không tự chốt một mình: họ gửi lựa chọn cho người đi cùng và chờ xác nhận.** Hành vi này lặp lại ở cả 2 người. — Bằng chứng: P1 "Mình tìm vé sau đó sẽ gửi cho các bạn để thống nhất" [02:15]; P2 thấy chuyến ổn nhưng "chưa đặt thì chưa biết bạn đừng có đi cùng đợt không" [03:20].
+2. **Với xe khách, giá không phải điều khiến họ chần chừ.** Giá đã được thống nhất từ đầu hoặc chênh lệch không đáng kể. — Bằng chứng: P1 "phù hợp với cái giá tiền mà mà mọi người đã ta ghé lúc đầu" [03:13]; P2 "Mình thấy nó cũng xào xào với nhau hơn" [04:30].
+3. **Họ chọn chuyến theo giờ, điểm đón và chất lượng nhà xe; chất lượng là nỗi khó chịu lặp lại.** — Bằng chứng: P2 "Một kiện ý mình quan tâm là giờ" [02:13], "có 1 chuyện đi sớm quá, mình có qua 1 chuyện thì đón hơi xa" [02:30]; P1 "Hầu như chuyến xe chuyến xe nào cũng có phát sinh một vài cái vấn đề như vậy" [03:52].
 
-1. P1 có khoảng chờ trước khi mua và cho biết đã xem giá nhiều lần; động cơ xem lại chưa rõ. — Bằng chứng: "chắc rơi khoảng độ tầm 3 ngày" [00:41]; "tầm 3 đến 4 lần gì đấy" [01:57].
-2. Quyết định chọn vé có bước trao đổi với cả nhóm; chưa rõ bước này có gây chậm hay thiệt hại không. — Bằng chứng: "Mình tìm vé sau đó sẽ gửi cho các bạn để thống nhất" [02:15].
-3. Điều không như ý P1 kể là tình trạng trên chuyến xe, khác với giả thuyết về giá. — Bằng chứng: "Nhà xe nhận quá nhiều khách chẳng hạn thì có thể dẫn đến là trong đi xe thì hơi bị nhồi nhét" [03:34].
+**Giả thuyết của nhóm:**
+- **Problem Hypothesis chính (A, bất định về giá): bị bác bỏ** với 2 người đi xe khách, vì không ai chờ giá giảm và giá đã định trước hoặc sàn sàn nhau.
+- **Cách giải thích cạnh tranh B (chờ người đi cùng chốt): được ủng hộ một phần**, vì hành vi chờ có thật ở cả 2 người, nhưng **chưa đủ bằng chứng** là nó gây hậu quả.
 
-**Giả thuyết của nhóm: chưa đủ bằng chứng.** P1 có chờ và xem giá nhiều lần, nhưng chưa xác định được nguyên nhân, chi phí hay hậu quả liên quan đến giá; cần kiểm tra và đối chiếu dữ liệu P2.
+Mới có 2 cuộc phỏng vấn, đều là xe khách, nên đây **chưa phải validation**.
 
-**Ẩn số còn lại:** Lý do P1 xem lại giá, tác động cụ thể của việc chờ nhóm và trải nghiệm của P2; cần kiểm tra thêm việc khó khăn nào thực sự ảnh hưởng tới quyết định mua vé.
+**Ẩn số còn lại:**
+- Việc chờ người đi cùng có làm mất chỗ, tăng giá hay phải đổi chuyến không? Đã từng xảy ra lần nào chưa?
+- Với **vé máy bay**, nơi giá biến động mạnh, A có đứng vững không?
+- Chất lượng nhà xe (nhồi nhét, giờ, điểm đón) có phải pain lớn hơn giá không? Họ đã làm gì để tránh?
 
 ---
 
@@ -194,5 +207,5 @@ Tôi sx hỏi chi tiết về hậu quả của vấn đề đó .
 | 1 · Bản hội tụ | Soạn chuỗi Solution → Evidence, bảng actor, Pain A/B, Evidence Map | Đối chiếu với nháp cá nhân | Bản của AI tập trung vào người tự đặt vé máy bay và chỉ có A/B. AI **bỏ sót** barrier (a) và (c) mà nháp của thành viên tìm ra. Nhóm đã đưa (a), (c) vào Brief (mục 2) và Big 3 #2 |
 | 1 · Parking Lot | Đề xuất 7 hướng, trong đó 5 hướng không dùng AI | Kiểm tra và xác nhận lại các hướng | Chưa ghi nhận điểm đã sửa |
 | 2 · Conversation Guide | Soạn câu hỏi, rút gọn thành kịch bản nói; Codex tạo hội thoại mẫu để Vũ Văn Chủ tham khảo | Chọn Big 3; Vũ Văn Chủ học theo hội thoại mẫu và tự thực hiện cuộc phỏng vấn | Bản đầu của AI dài 15 câu và **không theo mẫu Chặng 2** (thiếu Big 3, recruitment check, 3 phản xạ). Đã viết lại theo mẫu ở mục 3. Hội thoại mẫu chỉ dùng để tham khảo; P2 kể trải nghiệm thực tế |
-| 3 · Phỏng vấn | Cung cấp file mẫu. Từ transcript của Huy: xếp trích dẫn nguyên văn (kèm mốc thời gian) vào các ô Interview Record, gợi ý nháp bảng đối chiếu Big 3. Với P2, Codex dùng faster-whisper tạo bản chép ban đầu và hỗ trợ soạn notes | Các thành viên tự phỏng vấn và ghi âm; Huy kiểm tra bảng đối chiếu, Practice Note; Vũ Văn Chủ chỉnh sửa transcript P2 | AI không sửa lời P1; lỗi nhận dạng giữ nguyên trong transcript. Bản chép tự động P2 có lỗi nhận dạng, cần đối chiếu với bản ghi |
-| 4 · Insight, Reflection | Hỗ trợ sắp xếp ghi chép và đối chiếu insight từ transcript | Reflection **100% mỗi người tự viết** | Không dùng hội thoại mẫu làm lời trích của người tham gia; dựa vào bản ghi và transcript |
+| 3 · Phỏng vấn | Cung cấp file mẫu. Từ transcript của Huy: xếp trích dẫn nguyên văn (kèm mốc thời gian) vào các ô Interview Record, gợi ý nháp bảng đối chiếu Big 3. Với P2, Codex dùng faster-whisper tạo bản chép ban đầu và hỗ trợ soạn notes | Các thành viên tự phỏng vấn và ghi âm; Huy kiểm tra bảng đối chiếu; Vũ Văn Chủ chỉnh sửa transcript P2 | AI không sửa lời P1; lỗi nhận dạng giữ nguyên trong transcript. Bản chép tự động P2 có lỗi nhận dạng, cần đối chiếu với bản ghi |
+| 4 · Insight, Reflection | Codex soạn nháp 4.2, 4.3 từ P1. Sau đó Claude soạn lại 4.2, 4.3 từ **cả 2 transcript**: tìm hành vi lặp lại, chọn trích dẫn nguyên văn kèm mốc thời gian, viết nháp insight và kết luận giả thuyết | Dòng 4.1 của từng người. Reflection **100% mỗi người tự viết**. Nhóm đọc lại và chốt 4.2, 4.3 | Bản nháp đầu chỉ dựa trên P1, chưa đối chiếu P2. Trích dẫn P2 giữ nguyên lỗi nhận dạng, cách hiểu của nhóm ghi riêng trong `[= …]`. Không dùng hội thoại mẫu làm lời trích của người tham gia |
