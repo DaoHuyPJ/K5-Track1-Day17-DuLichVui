@@ -1,7 +1,7 @@
 # Lab ngày 17 · Case 2: Săn vé tự động
 
 > Danh sách thành viên: xem [TEAM.md](TEAM.md).
-> Kết quả buổi này **chưa phải validation**. Theo xác nhận mới nhất của người phỏng vấn, P2 kể trải nghiệm thật theo hội thoại chuẩn bị trước; transcript P2 cần được đối chiếu với bản ghi.
+> Kết quả buổi này **chưa phải validation**, vì nhóm mới thực hiện hai cuộc phỏng vấn.
 
 **Các file trong repo**
 
@@ -127,14 +127,14 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 
 ## 4. Insight Summary
 
-> Phần dưới đang tổng hợp **tạm thời từ P1**; cần bổ sung và đối chiếu với P2 sau khi kiểm tra transcript P2. Cột "nói hoặc làm" ghi nguyên văn điều đã xảy ra. Cột "hiểu" mới là suy đoán của nhóm.
+> Cột "nói hoặc làm" ghi nguyên văn điều đã xảy ra. Cột "hiểu" là suy đoán của nhóm.
 
 ### 4.1 Bảng gom insight
 
 | Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết: ủng hộ / bác bỏ / chưa rõ |
 |---|---|---|---|
 | Đào Quang Huy (2A202603642) | Lý do chốt vé: "nhà xe phải còn chỗ để cho mình đặt và nó phù hợp với cái giá tiền mà mà mọi người đã ta ghé lúc đầu" [03:13]. Điều không như ý: "Nhà xe nhận quá nhiều khách … trong đi xe thì hơi bị nhồi nhét" [03:34], "Hầu như chuyến xe chuyến xe nào cũng có phát sinh một vài cái vấn đề như vậy" [03:52] | Vào mùa du lịch cao điểm, việc có chỗ chắc chắn là quan trọng. Tình trạng nhồi nhét hay thiếu chỗ có thể là do không giữ được chỗ ngay từ đầu | **A (giá): bác bỏ một phần**, vì nhóm có mức giá định sẵn. **Pain về chỗ: chưa rõ**, vì P1 không kể lần nào bị hết chỗ, còn chuyện nhồi nhét có thể do nhà xe chứ không phải do đặt muộn |
-| Vũ Văn Chủ (2A202603873) | Đã có bản ghi và notes P2; transcript cần nghe kiểm tra trước khi trích dẫn | Chưa tổng hợp đối chiếu | Chưa đánh giá |
+| Vũ Văn Chủ (2A202603873) | P2 nói thời gian từ lúc nghĩ đến chuyến đi đến khi đặt vé là “khoảng 2 ngày” [01:48], và xem vé “Chắc là 2-3 lần” [02:48]. | P2 xem vé nhiều lần và có khoảng chờ; việc đi cùng bạn cũng ảnh hưởng đến quyết định đặt vé. | **A (giá): chưa rõ** nguyên nhân xem lại. **B (chờ người đi cùng): ủng hộ một phần**, vì P2 chưa đặt khi chưa biết bạn có đi cùng được không [03:20]. |
 
 ### 4.2 Đối chiếu với giả thuyết
 
@@ -173,25 +173,26 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 
 ### Vũ Văn Chủ · 2A202603873
 
-1. ………
-2. ………
-3. ………
+1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?
+Sau buổi phỏng vấn tôi thấy giá cả không phải là tất cả , đôi khi lợi thế của phần mềm cũng là 1 sự tiện lợi nao đó mà phần mềm mang lại . 
+2. Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?
+Bạn đã trải qua trường hợp nào như vậy rồi ? Nếu như vậy thì bạn có thể kể thêm đôi chút được không ? 
+3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?
+Tôi sx hỏi chi tiết về hậu quả của vấn đề đó . 
 
----
+
 
 ## 6. AI Support Log
 
-**Công cụ:** Claude (Anthropic), dùng qua Claude Code. **Người dùng:** Đào Quang Huy.
-**Nguyên tắc:** AI chỉ soạn nháp và khung. Evidence phỏng vấn, transcript và Reflection do người thật làm. Không dùng AI để viết lại lời của interviewee.
+**Công cụ:** Claude (Anthropic) qua Claude Code — Đào Quang Huy; Codex (OpenAI) — Vũ Văn Chủ.
+**Nguyên tắc:** Nội dung phỏng vấn dựa trên lời người tham gia. AI hỗ trợ chuẩn bị, chuyển giọng nói thành chữ và sắp xếp ghi chép; thành viên kiểm tra transcript và tự viết Reflection.
 
 | Chặng | AI đã giúp gì | Phần thành viên tự làm | Điểm AI sai hoặc hời hợt, và nhóm đã sửa thế nào |
 |---|---|---|---|
 | Chọn case | Phân tích ưu nhược điểm của 6 case | Nhóm tự chốt Case 2 | AI gợi ý Case 1. Nhóm không theo |
-| 1 · Nháp cá nhân | Chỉ hỏi gợi mở, không đưa đáp án; ghép câu Capability từ ý của thành viên | **Đào Quang Huy:** actor là nhóm sinh viên đi du lịch xa, một người đặt, cả nhóm chia tiền; job là đặt vé mùa cao điểm mà giá vẫn tốt; tự đưa ra barrier (a) quá nhiều thông tin, (b) chờ bạn bè, (c) sợ bị lừa; tự viết lại dấu hiệu bác bỏ. **Thành viên 2:** ……… | Câu Capability đầu tiên của thành viên còn kể lại solution. AI chỉ ra lỗi, thành viên tự viết lại. Dòng "bác bỏ" ban đầu là gợi ý của AI, thành viên đã viết lại bằng lời của mình |
+| 1 · Nháp cá nhân | Chỉ hỏi gợi mở, không đưa đáp án; ghép câu Capability từ ý của thành viên | **Đào Quang Huy:** actor là nhóm sinh viên đi du lịch xa, một người đặt, cả nhóm chia tiền; job là đặt vé mùa cao điểm mà giá vẫn tốt; tự đưa ra barrier (a) quá nhiều thông tin, (b) chờ bạn bè, (c) sợ bị lừa; tự viết lại dấu hiệu bác bỏ. **Vũ Văn Chủ:** chưa có thông tin về nháp cá nhân; ở phần phỏng vấn, tham khảo hội thoại mẫu rồi tự hỏi và ghi âm P2 về trải nghiệm đặt vé thực tế | Câu Capability đầu tiên của thành viên còn kể lại solution. AI chỉ ra lỗi, thành viên tự viết lại. Dòng "bác bỏ" ban đầu là gợi ý của AI, thành viên đã viết lại bằng lời của mình |
 | 1 · Bản hội tụ | Soạn chuỗi Solution → Evidence, bảng actor, Pain A/B, Evidence Map | Đối chiếu với nháp cá nhân | Bản của AI tập trung vào người tự đặt vé máy bay và chỉ có A/B. AI **bỏ sót** barrier (a) và (c) mà nháp của thành viên tìm ra. Nhóm đã đưa (a), (c) vào Brief (mục 2) và Big 3 #2 |
-| 1 · Parking Lot | Đề xuất 7 hướng, trong đó 5 hướng không dùng AI | ……… | ……… |
-| 2 · Conversation Guide | Soạn câu hỏi, rút gọn thành kịch bản nói | Chọn Big 3; ……… | Bản đầu của AI dài 15 câu và **không theo mẫu Chặng 2** (thiếu Big 3, recruitment check, 3 phản xạ). Đã viết lại theo mẫu ở mục 3 |
-| 3 · Phỏng vấn | Cung cấp file mẫu. Từ transcript của Huy: xếp trích dẫn nguyên văn (kèm mốc thời gian) vào các ô Interview Record, gợi ý nháp bảng đối chiếu Big 3 | **Người làm**: phỏng vấn, ghi âm, transcript (bằng WhisperAI, Powered by OpenAI), kiểm tra lại bảng đối chiếu, Practice Note | AI không sửa lời P1; lỗi nhận dạng giữ nguyên trong transcript. ……… |
-| 4 · Insight, Reflection | ……… *(nếu dùng: chỉ sắp xếp bảng, không viết lại lời user)* | Reflection **100% mỗi người tự viết** | ……… |
-| Chuẩn bị phần thành viên 2 | Codex (OpenAI) đọc hướng dẫn và repo, chuẩn bị kịch bản và hội thoại mẫu, tạo khung ba file P2 và tóm tắt sơ bộ P1 tại mục 4 | Thành viên ghi âm theo hội thoại chuẩn bị trước; xác nhận mới nhất là P2 kể trải nghiệm thật; cần đối chiếu P1/P2 và tự viết Reflection | Mục 4 chỉ dựa trên P1 và cần cập nhật sau khi kiểm tra transcript P2 |
-| Chép bản ghi P2 | Codex dùng faster-whisper chạy trên máy để tạo bản nháp có mốc thời gian từ bản ghi, dựa trên đó soạn notes | Thành viên cần nghe đối chiếu, sửa lỗi và phân biệt người nói | Nhận dạng tự động còn nhiều lỗi; transcript nháp chưa phải bản chép nguyên văn đã kiểm tra |
+| 1 · Parking Lot | Đề xuất 7 hướng, trong đó 5 hướng không dùng AI | Kiểm tra và xác nhận lại các hướng | Chưa ghi nhận điểm đã sửa |
+| 2 · Conversation Guide | Soạn câu hỏi, rút gọn thành kịch bản nói; Codex tạo hội thoại mẫu để Vũ Văn Chủ tham khảo | Chọn Big 3; Vũ Văn Chủ học theo hội thoại mẫu và tự thực hiện cuộc phỏng vấn | Bản đầu của AI dài 15 câu và **không theo mẫu Chặng 2** (thiếu Big 3, recruitment check, 3 phản xạ). Đã viết lại theo mẫu ở mục 3. Hội thoại mẫu chỉ dùng để tham khảo; P2 kể trải nghiệm thực tế |
+| 3 · Phỏng vấn | Cung cấp file mẫu. Từ transcript của Huy: xếp trích dẫn nguyên văn (kèm mốc thời gian) vào các ô Interview Record, gợi ý nháp bảng đối chiếu Big 3. Với P2, Codex dùng faster-whisper tạo bản chép ban đầu và hỗ trợ soạn notes | Các thành viên tự phỏng vấn và ghi âm; Huy kiểm tra bảng đối chiếu, Practice Note; Vũ Văn Chủ chỉnh sửa transcript P2 | AI không sửa lời P1; lỗi nhận dạng giữ nguyên trong transcript. Bản chép tự động P2 có lỗi nhận dạng, cần đối chiếu với bản ghi |
+| 4 · Insight, Reflection | Hỗ trợ sắp xếp ghi chép và đối chiếu insight từ transcript | Reflection **100% mỗi người tự viết** | Không dùng hội thoại mẫu làm lời trích của người tham gia; dựa vào bản ghi và transcript |
