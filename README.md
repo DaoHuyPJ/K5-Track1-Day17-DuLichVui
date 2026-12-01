@@ -138,7 +138,7 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 
 | Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết: ủng hộ / bác bỏ / chưa rõ |
 |---|---|---|---|
-| Đào Quang Huy (2A202603642) | | | |
+| Đào Quang Huy (2A202603642) | Lý do chốt vé: "nhà xe phải còn chỗ để cho mình đặt và nó phù hợp với cái giá tiền mà mà mọi người đã ta ghé lúc đầu" [03:13]. Điều không như ý: "Nhà xe nhận quá nhiều khách … trong đi xe thì hơi bị nhồi nhét" [03:34], "Hầu như chuyến xe chuyến xe nào cũng có phát sinh một vài cái vấn đề như vậy" [03:52] | Vào mùa du lịch cao điểm, việc có chỗ chắc chắn là quan trọng. Tình trạng nhồi nhét hay thiếu chỗ có thể là do không giữ được chỗ ngay từ đầu | **A (giá): bác bỏ một phần**, vì nhóm có mức giá định sẵn. **Pain về chỗ: chưa rõ**, vì P1 không kể lần nào bị hết chỗ, còn chuyện nhồi nhét có thể do nhà xe chứ không phải do đặt muộn |
 | ……… | | | |
 
 ### 4.2 Đối chiếu với giả thuyết
@@ -168,11 +168,11 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 ### Đào Quang Huy · 2A202603642
 
 1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?
-   ………
+   Sau buổi phỏng vấn tôi biết được là giá cả không phải vấn đề quá lớn, chất lượng nhà xe mới là chuyện P1 khó chịu (vì nhồi nhét khách), và tôi cũng suýt nữa hiểu nhầm theo hướng "giữ chỗ".
 2. Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?
-   ………
+   Câu hiệu quả nhất là "Thế có gì không như ý không ạ?" [03:30], vì nhờ câu này mà tôi nghe được câu trả lời: "Nhà xe nhận quá nhiều khách chẳng hạn thì có thể dẫn đến là trong đi xe thì hơi bị nhồi nhét." Tôi đã bỏ lỡ tín hiệu ở [03:03], khi P1 trả lời "Ừ có đấy" (có thay đổi ý định trong lúc chờ) mà tôi không hỏi tiếp.
 3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?
-   ………
+   Ở [03:03] tôi sẽ hỏi tiếp: thay đổi gì, vì sao.
 
 ### ……… · ………
 
@@ -194,5 +194,5 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 | 1 · Bản hội tụ | Soạn chuỗi Solution → Evidence, bảng actor, Pain A/B, Evidence Map | Đối chiếu với nháp cá nhân | Bản của AI tập trung vào người tự đặt vé máy bay và chỉ có A/B. AI **bỏ sót** barrier (a) và (c) mà nháp của thành viên tìm ra. Nhóm đã đưa (a), (c) vào Brief (mục 2) và Big 3 #2 |
 | 1 · Parking Lot | Đề xuất 7 hướng, trong đó 5 hướng không dùng AI | ……… | ……… |
 | 2 · Conversation Guide | Soạn câu hỏi, rút gọn thành kịch bản nói | Chọn Big 3; ……… | Bản đầu của AI dài 15 câu và **không theo mẫu Chặng 2** (thiếu Big 3, recruitment check, 3 phản xạ). Đã viết lại theo mẫu ở mục 3 |
-| 3 · Phỏng vấn | Chỉ cung cấp file mẫu | **100% người làm**: phỏng vấn, ghi âm, transcript | — |
+| 3 · Phỏng vấn | Cung cấp file mẫu. Từ transcript của Huy: xếp trích dẫn nguyên văn (kèm mốc thời gian) vào các ô Interview Record, gợi ý nháp bảng đối chiếu Big 3 | **Người làm**: phỏng vấn, ghi âm, transcript (bằng WhisperAI, Powered by OpenAI), kiểm tra lại bảng đối chiếu, Practice Note | AI không sửa lời P1; lỗi nhận dạng giữ nguyên trong transcript. ……… |
 | 4 · Insight, Reflection | ……… *(nếu dùng: chỉ sắp xếp bảng, không viết lại lời user)* | Reflection **100% mỗi người tự viết** | ……… |
