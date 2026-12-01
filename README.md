@@ -8,9 +8,6 @@
 | File | Nội dung |
 |---|---|
 | [TEAM.md](TEAM.md) | Tên nhóm, họ tên và mã học viên |
-| [01-problem-hypothesis.md](01-problem-hypothesis.md) | Chặng 1 đầy đủ: nháp cá nhân, chuỗi Solution → Evidence, Evidence Map |
-| [02-solution-parking-lot.md](02-solution-parking-lot.md) | Các hướng giải quyết đã được park lại |
-| [03b-kich-ban-phong-van.md](03b-kich-ban-phong-van.md) | Bản nói của Conversation Guide, cầm theo khi phỏng vấn |
 | [interview/](interview/) | Mỗi thành viên có `MãHọcViên-notes.md`, recording (hoặc `-recording-link.md`) và `-transcript.md` |
 
 ---
@@ -24,8 +21,6 @@
 ---
 
 ## 2. Problem Hypothesis Brief
-
-*Bản đầy đủ nằm ở [01-problem-hypothesis.md](01-problem-hypothesis.md).*
 
 **Capability trung tính:** giúp người đã có ý định đi một chuyến mua được vé ở mức giá họ chấp nhận được, vào lúc họ sẵn sàng quyết định, mà không phải tự bỏ công theo dõi liên tục.
 
