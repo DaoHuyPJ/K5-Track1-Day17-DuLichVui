@@ -1,7 +1,7 @@
 # Lab ngày 17 · Case 2: Săn vé tự động
 
 > Danh sách thành viên: xem [TEAM.md](TEAM.md).
-> Kết quả buổi này **chưa phải validation**, vì mới có 2 cuộc phỏng vấn.
+> Kết quả buổi này **chưa phải validation**. Theo xác nhận mới nhất của người phỏng vấn, P2 kể trải nghiệm thật theo hội thoại chuẩn bị trước; transcript P2 cần được đối chiếu với bản ghi.
 
 **Các file trong repo**
 
@@ -127,32 +127,34 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 
 ## 4. Insight Summary
 
-> Điền **sau khi** có đủ hai file `interview/*-notes.md`. Cột "nói hoặc làm" ghi nguyên văn điều đã xảy ra. Cột "hiểu" mới là suy đoán của nhóm.
+> Phần dưới đang tổng hợp **tạm thời từ P1**; cần bổ sung và đối chiếu với P2 sau khi kiểm tra transcript P2. Cột "nói hoặc làm" ghi nguyên văn điều đã xảy ra. Cột "hiểu" mới là suy đoán của nhóm.
 
 ### 4.1 Bảng gom insight
 
 | Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết: ủng hộ / bác bỏ / chưa rõ |
 |---|---|---|---|
 | Đào Quang Huy (2A202603642) | Lý do chốt vé: "nhà xe phải còn chỗ để cho mình đặt và nó phù hợp với cái giá tiền mà mà mọi người đã ta ghé lúc đầu" [03:13]. Điều không như ý: "Nhà xe nhận quá nhiều khách … trong đi xe thì hơi bị nhồi nhét" [03:34], "Hầu như chuyến xe chuyến xe nào cũng có phát sinh một vài cái vấn đề như vậy" [03:52] | Vào mùa du lịch cao điểm, việc có chỗ chắc chắn là quan trọng. Tình trạng nhồi nhét hay thiếu chỗ có thể là do không giữ được chỗ ngay từ đầu | **A (giá): bác bỏ một phần**, vì nhóm có mức giá định sẵn. **Pain về chỗ: chưa rõ**, vì P1 không kể lần nào bị hết chỗ, còn chuyện nhồi nhét có thể do nhà xe chứ không phải do đặt muộn |
-| ……… | | | |
+| Vũ Văn Chủ (2A202603873) | Đã có bản ghi và notes P2; transcript cần nghe kiểm tra trước khi trích dẫn | Chưa tổng hợp đối chiếu | Chưa đánh giá |
 
 ### 4.2 Đối chiếu với giả thuyết
 
-- **Tình huống, hành vi hay workaround nào lặp lại ở cả 2 người?** ………
+- **Tình huống, hành vi hay workaround nào lặp lại ở cả 2 người?** Chưa đối chiếu: cần kiểm tra transcript P2.
 - **Giả thuyết nào có bằng chứng ủng hộ? Cái nào bị bác bỏ hoặc không ai nhắc tới?** (A, B, (a), (c), "chưa chắc có đi")
-  ………
-- **Điều gì bất ngờ, nằm ngoài giả thuyết ban đầu?** ………
-- **Điều gì vẫn chỉ là giả định, cần hỏi thêm hoặc thử ở ngày 19?** ………
+  Với P1, có khoảng chờ và xem giá nhiều lần, nhưng chưa rõ lý do xem lại có phải để chờ giá giảm (A). P1 gửi lựa chọn cho nhóm thống nhất, nhưng chưa rõ việc chờ nhóm có làm chậm hay gây thiệt hại (B). Việc tìm và so sánh nhiều lựa chọn chưa đủ chứng minh nhiều nguồn là khó khăn (a). P1 chưa nhắc tới lo bị lừa (c) hay chưa chắc có đi; chưa thể kết luận về P2.
+- **Điều gì bất ngờ, nằm ngoài giả thuyết ban đầu?** P1 kể chuyến xe bị nhồi nhét [03:34]; đây là vấn đề chất lượng chuyến đi, chưa có bằng chứng liên hệ với việc đặt vé muộn.
+- **Điều gì vẫn chỉ là giả định, cần hỏi thêm hoặc thử ở ngày 19?** Chưa rõ tại sao P1 xem giá nhiều lần, việc chờ nhóm kéo dài bao lâu, giá đã trả hoặc thay đổi ra sao; cần kiểm tra thêm transcript P2 trước khi kết luận hoặc thử giả thuyết.
 
 ### 4.3 Insight
 
-1. ……… — Bằng chứng: "………"
-2. ……… — Bằng chứng: "………"
-3. ……… — Bằng chứng: "………"
+*Nhận định sơ bộ từ P1; sẽ cập nhật sau khi kiểm tra và đối chiếu P2.*
 
-**Giả thuyết của nhóm:** được ủng hộ / bị bác bỏ / chưa đủ bằng chứng. Lý do: ………
+1. P1 có khoảng chờ trước khi mua và cho biết đã xem giá nhiều lần; động cơ xem lại chưa rõ. — Bằng chứng: "chắc rơi khoảng độ tầm 3 ngày" [00:41]; "tầm 3 đến 4 lần gì đấy" [01:57].
+2. Quyết định chọn vé có bước trao đổi với cả nhóm; chưa rõ bước này có gây chậm hay thiệt hại không. — Bằng chứng: "Mình tìm vé sau đó sẽ gửi cho các bạn để thống nhất" [02:15].
+3. Điều không như ý P1 kể là tình trạng trên chuyến xe, khác với giả thuyết về giá. — Bằng chứng: "Nhà xe nhận quá nhiều khách chẳng hạn thì có thể dẫn đến là trong đi xe thì hơi bị nhồi nhét" [03:34].
 
-**Ẩn số còn lại:** ………
+**Giả thuyết của nhóm: chưa đủ bằng chứng.** P1 có chờ và xem giá nhiều lần, nhưng chưa xác định được nguyên nhân, chi phí hay hậu quả liên quan đến giá; cần kiểm tra và đối chiếu dữ liệu P2.
+
+**Ẩn số còn lại:** Lý do P1 xem lại giá, tác động cụ thể của việc chờ nhóm và trải nghiệm của P2; cần kiểm tra thêm việc khó khăn nào thực sự ảnh hưởng tới quyết định mua vé.
 
 ---
 
@@ -169,7 +171,7 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?
    Ở [03:03] tôi sẽ hỏi tiếp: thay đổi gì, vì sao.
 
-### ……… · ………
+### Vũ Văn Chủ · 2A202603873
 
 1. ………
 2. ………
@@ -191,3 +193,5 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 | 2 · Conversation Guide | Soạn câu hỏi, rút gọn thành kịch bản nói | Chọn Big 3; ……… | Bản đầu của AI dài 15 câu và **không theo mẫu Chặng 2** (thiếu Big 3, recruitment check, 3 phản xạ). Đã viết lại theo mẫu ở mục 3 |
 | 3 · Phỏng vấn | Cung cấp file mẫu. Từ transcript của Huy: xếp trích dẫn nguyên văn (kèm mốc thời gian) vào các ô Interview Record, gợi ý nháp bảng đối chiếu Big 3 | **Người làm**: phỏng vấn, ghi âm, transcript (bằng WhisperAI, Powered by OpenAI), kiểm tra lại bảng đối chiếu, Practice Note | AI không sửa lời P1; lỗi nhận dạng giữ nguyên trong transcript. ……… |
 | 4 · Insight, Reflection | ……… *(nếu dùng: chỉ sắp xếp bảng, không viết lại lời user)* | Reflection **100% mỗi người tự viết** | ……… |
+| Chuẩn bị phần thành viên 2 | Codex (OpenAI) đọc hướng dẫn và repo, chuẩn bị kịch bản và hội thoại mẫu, tạo khung ba file P2 và tóm tắt sơ bộ P1 tại mục 4 | Thành viên ghi âm theo hội thoại chuẩn bị trước; xác nhận mới nhất là P2 kể trải nghiệm thật; cần đối chiếu P1/P2 và tự viết Reflection | Mục 4 chỉ dựa trên P1 và cần cập nhật sau khi kiểm tra transcript P2 |
+| Chép bản ghi P2 | Codex dùng faster-whisper chạy trên máy để tạo bản nháp có mốc thời gian từ bản ghi, dựa trên đó soạn notes | Thành viên cần nghe đối chiếu, sửa lỗi và phân biệt người nói | Nhận dạng tự động còn nhiều lỗi; transcript nháp chưa phải bản chép nguyên văn đã kiểm tra |
