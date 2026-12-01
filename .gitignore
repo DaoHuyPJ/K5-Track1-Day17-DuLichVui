@@ -3,6 +3,10 @@ interviewees.md
 # File của editor và extension
 .vscode/
 .snapshots/
-# File ghi âm KHÔNG bị ignore: đề yêu cầu nộp interview/MãHọcViên-recording.m4a (repo phải để private)
+# File ghi âm: repo public nên KHÔNG đưa lên. Bản ghi để trên Drive (chia sẻ "Hạn chế"), link ghi trong interview/MãHọcViên-recording-link.md
+*.m4a
+*.mp3
+*.mp4
+*.wav
 # Ghi chú làm việc của Claude (chỉ giữ ở máy)
 CLAUDE.md
