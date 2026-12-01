@@ -113,15 +113,20 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 
 | Kiểm tra | ✔ |
 |---|---|
-| Không câu nào làm lộ solution (AI, săn vé, báo giá, giữ chỗ) | ☐ |
-| Không câu nào hỏi ý kiến hoặc dự đoán tương lai | ☐ |
-| Story opener đã neo vào "lần gần nhất" | ☐ |
-| Ba câu hỏi chính nối với Big 3 | ☐ |
-| Có câu có thể làm giả thuyết yếu đi (Big 3 #1: mua ngay, không có khoảng chờ) | ☐ |
-| Interviewee đã đáp ứng tiêu chí tuyển | ☐ |
-| Mỗi thành viên đã biết mình sẽ phỏng vấn ai | ☐ |
+| Không câu nào làm lộ solution (AI, săn vé, báo giá, giữ chỗ) | ☑ |
+| Không câu nào hỏi ý kiến hoặc dự đoán tương lai | ☑ *(trong guide; khi phỏng vấn thật vẫn có vài câu hỏi có/không, xem Reflection)* |
+| Story opener đã neo vào "lần gần nhất" | ☑ |
+| Ba câu hỏi chính nối với Big 3 | ☑ |
+| Có câu có thể làm giả thuyết yếu đi (Big 3 #1: mua ngay, không có khoảng chờ) | ☑ |
+| Interviewee đã đáp ứng tiêu chí tuyển | ☑ P1: "Có ạ, mình đặt xe khách" [00:07] · P2: "gần đây thì mình tự đặt xe khách" [00:39] |
+| Mỗi thành viên đã biết mình sẽ phỏng vấn ai | ☑ |
 
-**Phân công:** mỗi thành viên ghép cặp với một học viên ngoài nhóm trong giờ lab, đổi vai, mỗi lượt 15 phút. Mỗi người ghi lại lượt mình làm interviewer vào `interview/MãHọcViên-notes.md`.
+**Phân công:** mỗi thành viên phỏng vấn một người ngoài nhóm và ghi lại lượt mình làm interviewer vào `interview/MãHọcViên-notes.md`.
+
+| Interviewer | Người được phỏng vấn | Thời lượng thực tế |
+|---|---|---|
+| Đào Quang Huy (2A202603642) | P1 | khoảng 4 phút |
+| Vũ Văn Chủ (2A202603873) | P2 | khoảng 4 phút 37 giây |
 
 ---
 
