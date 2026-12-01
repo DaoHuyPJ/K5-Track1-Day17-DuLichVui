@@ -1,0 +1,8 @@
+# Thông tin liên lạc của interviewee: chỉ giữ ở máy, không đưa lên repo
+interviewees.md
+# File của editor và extension
+.vscode/
+.snapshots/
+# File ghi âm KHÔNG bị ignore: đề yêu cầu nộp interview/MãHọcViên-recording.m4a (repo phải để private)
+# Ghi chú làm việc của Claude (chỉ giữ ở máy)
+CLAUDE.md
