@@ -143,10 +143,10 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 - **Tình huống, hành vi hay workaround nào lặp lại ở cả 2 người?**
   - **Gửi lựa chọn cho người đi cùng rồi mới chốt.** P1: "Mình tìm vé sau đó sẽ gửi cho các bạn để thống nhất" [02:15]. P2: "Mình gửi thông kim trên đó thì bạn ấy để bạn ấy xong trước" [03:27] `[= gửi thông tin chuyến cho bạn xem trước]`.
   - **Khoảng chờ ngắn (2–3 ngày) và xem lại vài lần.** P1: "chắc rơi khoảng độ tầm 3 ngày" [00:41], "tầm 3 đến 4 lần" [01:57]. P2: "khoảng 2 ngày" [01:48], "Chắc là 2-3 lần" [02:48].
-  - Cả hai đều đặt **xe khách**, chọn giữa **2–3 nhà xe hoặc chuyến**, người đặt trả tiền rồi chia với người đi cùng.
+  - Cả hai đều đặt **xe khách** (P1 [00:07], P2 [00:39]) và chọn giữa **2–3 nhà xe hoặc chuyến** (P1 "hai đến ba nhà xe" [01:37], P2 "khoảng 3 chuyện" [02:30]). Tiền vé: P1 nói "Cái nhóm thôi" [02:24]; P2 "mình đặt là trả tiền trước, sau đó thì bạn kia chuyển, ngược lại tiền thôi" [03:49].
 - **Giả thuyết nào có bằng chứng ủng hộ? Cái nào bị bác bỏ hoặc không ai nhắc tới?**
   - **B (chờ người đi cùng): ủng hộ ở cả 2 người.** P2 thấy chuyến ổn nhưng chưa đặt vì "chưa biết bạn đừng có đi cùng đợt không" [03:20] `[= chưa biết bạn có đi cùng được không]`. Chưa ai kể việc chờ gây **thiệt hại** (mất chỗ, giá tăng).
-  - **A (bất định về giá): bị làm yếu.** P1 so với mức giá nhóm "đã ta ghé lúc đầu" [03:13] `[= đã thống nhất từ đầu]`. P2 nói giá "cũng xào xào với nhau" [04:30] `[= sàn sàn như nhau]`. Không ai chờ giá giảm.
+  - **A (bất định về giá): bị làm yếu.** P1 so với mức giá nhóm "đã ta ghé lúc đầu" [03:13] `[= đã thống nhất từ đầu]`. P2 nói giá "cũng xào xào với nhau" [04:30] `[= sàn sàn như nhau]`. Không ai kể chuyện chờ giá giảm.
   - **(a) quá nhiều thông tin: chưa rõ.** Cả hai đều so sánh vài lựa chọn, nhưng không ai kể là khó hay mất nhiều thời gian.
   - **(c) sợ bị lừa** và **"chưa chắc có đi": không ai nhắc tới.**
 - **Điều gì bất ngờ, nằm ngoài giả thuyết ban đầu?** Tiêu chí chọn chuyến không phải giá mà là **giờ chạy, điểm đón và chất lượng nhà xe**. P2: "Một kiện ý mình quan tâm là giờ" [02:13], loại chuyến vì "đi sớm quá" và "đón hơi xa" [02:30]. P1 khó chịu vì "Nhà xe nhận quá nhiều khách … nhồi nhét" [03:34], và "Hầu như chuyến xe chuyến xe nào cũng có" [03:52].
@@ -159,7 +159,7 @@ Nếu được người khác đặt hộ thì ghi chú lại. Nếu không có 
 3. **Họ chọn chuyến theo giờ, điểm đón và chất lượng nhà xe; chất lượng là nỗi khó chịu lặp lại.** — Bằng chứng: P2 "Một kiện ý mình quan tâm là giờ" [02:13], "có 1 chuyện đi sớm quá, mình có qua 1 chuyện thì đón hơi xa" [02:30]; P1 "Hầu như chuyến xe chuyến xe nào cũng có phát sinh một vài cái vấn đề như vậy" [03:52].
 
 **Giả thuyết của nhóm:**
-- **Problem Hypothesis chính (A, bất định về giá): bị bác bỏ** với 2 người đi xe khách, vì không ai chờ giá giảm và giá đã định trước hoặc sàn sàn nhau.
+- **Problem Hypothesis chính (A, bất định về giá): bị bác bỏ** với 2 người đi xe khách, vì không ai kể chuyện chờ giá giảm, và giá đã định trước hoặc sàn sàn nhau.
 - **Cách giải thích cạnh tranh B (chờ người đi cùng chốt): được ủng hộ một phần**, vì hành vi chờ có thật ở cả 2 người, nhưng **chưa đủ bằng chứng** là nó gây hậu quả.
 
 Mới có 2 cuộc phỏng vấn, đều là xe khách, nên đây **chưa phải validation**.
